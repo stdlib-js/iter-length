@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-05)
+## Unreleased (2026-12-28)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`52d8d58`](https://github.com/stdlib-js/stdlib/commit/52d8d585c2077800b9cb91008f3a7e6cf5afdb0b) - **docs:** update related packages sections [(#17886)](https://github.com/stdlib-js/stdlib/pull/17886) _(by stdlib-bot)_
 -   [`0287136`](https://github.com/stdlib-js/stdlib/commit/0287136074eb89eede83a3cae5c5b51a7760a57e) - **bench:** refactor to use string interpolation in `iter` [(#11612)](https://github.com/stdlib-js/stdlib/pull/11612) _(by Karan Anand)_
 
 </details>
